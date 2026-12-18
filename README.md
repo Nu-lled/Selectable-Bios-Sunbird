@@ -12,7 +12,7 @@ JavaScript plugins for [Sunbird](https://github.com/sunbird-tools/sunbird), the 
 
 1. Copy the plugin's raw URL:
    ```text
-   https://raw.githubusercontent.com/Nu-lled/Selectable-Bios-Sunbird/refs/heads/main/selectable-bios.js](https://raw.githubusercontent.com/Nu-lled/Selectable-Bios-Sunbird/refs/heads/main/selectable-bios.js
+   https://raw.githubusercontent.com/Nu-lled/Selectable-Bios-Sunbird/refs/heads/main/selectable-bios.js
    ```
 2. In Discord, open **Settings → Sunbird → Plugins**, paste the URL, and install.
 3. Turn the plugin **on**.
